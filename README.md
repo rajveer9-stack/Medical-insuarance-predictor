@@ -47,11 +47,11 @@ This project performs the following tasks:
 ---
 
 ## 📂 Project Structure
-├── medical_insuarance_predictor.ipynb               # Jupyter Notebook
-├── insurance.csv                                    # Dataset
-└── README.md                                        # Project documentation
+   - medical_insuarance_predictor.ipynb               # Jupyter Notebook
+   - insurance.csv                                    # Dataset
+   - README.md                                        # Project documentation
 
-▶️ Running the Project
+##▶️ Running the Project
 
 Open the Jupyter Notebook:
 jupyter note
@@ -61,53 +61,46 @@ medical_insuarance_predictor.ipynb
 
 Run all cells in order.
 
-📊 Machine Learning Workflow
-Dataset
+##📊 Machine Learning Workflow
+-Dataset
    │
    ▼
-One-Hot Encoding
+-One-Hot Encoding
    │
    ▼
-Train-Test Split
+-Train-Test Split
    │
    ▼
-Feature Scaling (StandardScaler)
+-Feature Scaling (StandardScaler)
    │
    ▼
-Linear / Ridge / Lasso Regression
+-Linear / Ridge / Lasso Regression
    │
    ▼
-Prediction
+-Prediction
    │
    ▼
-Evaluation (R² / RMSE) & Insights
+-Evaluation (R² / RMSE) & Insights
 
-📈 Model Evaluation
+##📈 Model Evaluation
 
-The notebook evaluates the models using:
+#The notebook evaluates the models using:
 
-R-squared (R²) Score: ~0.783 for all models.
+-R-squared (R²) Score: ~0.783 for all models.
 
-Root Mean Squared Error (RMSE): ~$5,796.
+-Root Mean Squared Error (RMSE): ~$5,796.
 
-These metrics prove the models explain approximately 78.3% of the variance in the unseen test data.
+-These metrics prove the models explain approximately 78.3% of the variance in the unseen test data.
 
-📚 Concepts Covered
-Regression Analysis
+##📚 Concepts Covered
+-Regression Analysis
+-Data Preprocessing & Cleaning
+-One-Hot Encoding & Dummy Variable Trap
+-Feature Scaling & Data Leakage Prevention
+-L1 (Lasso) and L2 (Ridge) Regularization
+-Overfitting vs. Underfitting
+-Model Training & Evaluation
+-Feature Importance
 
-Data Preprocessing & Cleaning
-
-One-Hot Encoding & Dummy Variable Trap
-
-Feature Scaling & Data Leakage Prevention
-
-L1 (Lasso) and L2 (Ridge) Regularization
-
-Overfitting vs. Underfitting
-
-Model Training & Evaluation
-
-Feature Importance
-
-📄 License
-This project is intended for educational and learning purposes.
+##📄 License
+-This project is intended for educational and learning purposes.
