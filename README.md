@@ -47,9 +47,10 @@ This project performs the following tasks:
 ---
 
 ## 📂 Project Structure
-   - medical_insuarance_predictor.ipynb               # Jupyter Notebook
-   - insurance.csv                                    # Dataset
-   - README.md                                        # Project documentation
+   - medical_insuarance_predictor.ipynb               -# Jupyter Notebook
+   - insurance.csv                                    -# Dataset
+   - README.md                                        -# Project documentation
+---
 
 ##▶️ Running the Project
 
@@ -60,39 +61,43 @@ Open:
 medical_insuarance_predictor.ipynb
 
 Run all cells in order.
+---
 
 ##📊 Machine Learning Workflow
 -Dataset
-   │
-   ▼
+  - │
+    ▼
 -One-Hot Encoding
-   │
-   ▼
+ -  │
+ -  ▼
 -Train-Test Split
-   │
-   ▼
+ -  │
+ -  ▼
 -Feature Scaling (StandardScaler)
    │
    ▼
 -Linear / Ridge / Lasso Regression
-   │
-   ▼
+  - │
+   -▼
 -Prediction
-   │
-   ▼
+  - │
+   -▼
 -Evaluation (R² / RMSE) & Insights
 
+---
 ##📈 Model Evaluation
 
-#The notebook evaluates the models using:
+The notebook evaluates the models using:
 
 -R-squared (R²) Score: ~0.783 for all models.
 
 -Root Mean Squared Error (RMSE): ~$5,796.
 
 -These metrics prove the models explain approximately 78.3% of the variance in the unseen test data.
+---
 
 ##📚 Concepts Covered
+
 -Regression Analysis
 -Data Preprocessing & Cleaning
 -One-Hot Encoding & Dummy Variable Trap
@@ -101,6 +106,7 @@ Run all cells in order.
 -Overfitting vs. Underfitting
 -Model Training & Evaluation
 -Feature Importance
+---
 
 ##📄 License
 -This project is intended for educational and learning purposes.
