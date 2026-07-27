@@ -47,15 +47,15 @@ This project performs the following tasks:
 ---
 
 ## 📂 Project Structure
-├── medical_insuarance_2.ipynb               # Jupyter Notebook
-├── insurance.csv                            # Dataset
-└── README.md                                # Project documentation
+├── medical_insuarance_predictor.ipynb               # Jupyter Notebook
+├── insurance.csv                                    # Dataset
+└── README.md                                        # Project documentation
 
 ▶️ Running the Project
-Open the Jupyter Notebook:
 
-Bash
+Open the Jupyter Notebook:
 jupyter note
+
 Open:
 medical_insuarance_predictor.ipynb
 
@@ -83,6 +83,7 @@ Prediction
 Evaluation (R² / RMSE) & Insights
 
 📈 Model Evaluation
+
 The notebook evaluates the models using:
 
 R-squared (R²) Score: ~0.783 for all models.
