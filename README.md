@@ -50,63 +50,76 @@ This project performs the following tasks:
    - medical_insuarance_predictor.ipynb               -# Jupyter Notebook
    - insurance.csv                                    -# Dataset
    - README.md                                        -# Project documentation
+   - 
 ---
 
 ##▶️ Running the Project
 
-Open the Jupyter Notebook:
-jupyter note
+- Open the Jupyter Notebook:
+bash - jupyter note
 
-Open:
-medical_insuarance_predictor.ipynb
+- Open:
+ bash - medical_insuarance_predictor.ipynb
 
 Run all cells in order.
+
 ---
 
 ##📊 Machine Learning Workflow
--Dataset
+- Dataset
   - │
-    ▼
--One-Hot Encoding
- -  │
- -  ▼
--Train-Test Split
- -  │
- -  ▼
--Feature Scaling (StandardScaler)
-   │
-   ▼
--Linear / Ridge / Lasso Regression
+  - ▼
+- One-Hot Encoding
   - │
-   -▼
--Prediction
+  - ▼
+- Train-Test Split
   - │
-   -▼
--Evaluation (R² / RMSE) & Insights
+  - ▼
+- Feature Scaling (StandardScaler)
+  - │
+  - ▼
+- Linear / Ridge / Lasso Regression
+  - │
+  - ▼
+- Prediction
+  - │
+  - ▼
+- Evaluation (R² / RMSE) & Insights
 
 ---
+
 ##📈 Model Evaluation
 
-The notebook evaluates the models using:
+- The notebook evaluates the models using:
 
 -R-squared (R²) Score: ~0.783 for all models.
 
 -Root Mean Squared Error (RMSE): ~$5,796.
 
 -These metrics prove the models explain approximately 78.3% of the variance in the unseen test data.
+
 ---
 
 ##📚 Concepts Covered
 
--Regression Analysis
--Data Preprocessing & Cleaning
--One-Hot Encoding & Dummy Variable Trap
--Feature Scaling & Data Leakage Prevention
--L1 (Lasso) and L2 (Ridge) Regularization
--Overfitting vs. Underfitting
--Model Training & Evaluation
--Feature Importance
+- Regression Analysis
+
+- Data Preprocessing & Cleaning
+
+- One-Hot Encoding & Dummy Variable Trap
+
+- Feature Scaling & Data Leakage Prevention
+  
+- L1 (Lasso) and L2 (Ridge) Regularization
+  
+- Overfitting vs. Underfitting
+
+- Model Training & Evaluation
+
+- Feature Importance
+  
 ---
 
 ##📄 License
--This project is intended for educational and learning purposes.
+
+- This project is intended for educational and learning purposes.
